@@ -5,7 +5,7 @@ def main():
     chars = char_count(book_path)
 
     print(f"--- Begin report of {book_path} ---")
-    print(f"{wc} words found in the documnet \n")
+    print(f"{wc} words found in the document \n")
     report(book_path)
     print("--- End report ---")
 
