@@ -29,8 +29,11 @@ def char_count(path):
     return chars
 
 def report(path):
-    for char in char_count(path):
-        amount = char_count(path)[char.sort()]
-        print(f"The '{char}' character was found {amount} times")
+    char_counts = char_count(path)
+    sorted_chars = sorted(char_counts.items(), key=lambda x: x[1], reverse=True)
+
+    for char, amount in sorted_chars:
+        if char.isalpha():
+            print(f"The '{char}' character was found {amount} times")
 
 main()
